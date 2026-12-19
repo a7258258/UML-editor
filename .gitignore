@@ -1,0 +1,11 @@
+# Eclipse 工作區與設定
+.metadata/
+.settings/
+
+# 編譯輸出
+bin/
+*.class
+
+# 系統檔
+.DS_Store
+Thumbs.db
